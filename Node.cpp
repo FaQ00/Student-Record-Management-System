@@ -3,7 +3,7 @@ using namespace std;
 
 class Node {
 public:
-    int data;              // BST key: student roll number
+    int data;              
     string name;
     string course;
     double totalMarks;
